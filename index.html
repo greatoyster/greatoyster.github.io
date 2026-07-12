@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jiaqi Yang</title>
+<meta name="description" content="Jiaqi Yang — PhD student at ShanghaiTech University. Embodied AI, robot learning, and 3D vision.">
+<style>
+  :root{
+    --bg:#ffffff; --fg:#1a1a1a; --muted:#6b6b6b; --rule:#e6e6e6;
+    --accent:#0a66c2; --maxw:720px;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#0f1115; --fg:#e8e8e8; --muted:#9aa0a6; --rule:#262b33; --accent:#6ea8fe; }
+  }
+  *{ box-sizing:border-box; }
+  html{ -webkit-text-size-adjust:100%; }
+  body{
+    margin:0; background:var(--bg); color:var(--fg);
+    font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    padding:64px 20px 80px;
+  }
+  .wrap{ max-width:var(--maxw); margin:0 auto; }
+  a{ color:var(--accent); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+
+  header{ text-align:center; margin-bottom:8px; }
+  h1{
+    font-family:Georgia,"Times New Roman",serif;
+    font-weight:600; font-size:2rem; letter-spacing:.2px; margin:0 0 6px;
+  }
+  .tagline{ color:var(--muted); font-size:1rem; margin:0 0 14px; }
+  .links{ font-size:.95rem; }
+  .links a{ white-space:nowrap; }
+  .sep{ color:var(--rule); margin:0 .5em; }
+
+  section{ margin-top:44px; }
+  h2{
+    font-family:Georgia,"Times New Roman",serif;
+    font-size:1.05rem; font-weight:600; text-transform:uppercase; letter-spacing:1.5px;
+    color:var(--fg); margin:0 0 4px; padding-bottom:8px; border-bottom:1px solid var(--rule);
+  }
+  .bio{ color:var(--fg); }
+  .bio p{ margin:0 0 12px; }
+
+  ol.pubs{ list-style:none; margin:18px 0 0; padding:0; }
+  ol.pubs li{ margin:0 0 20px; }
+  .ptitle{ font-weight:600; }
+  .pauthors{ color:var(--muted); }
+  .pauthors b{ color:var(--fg); }
+  .pvenue{ font-style:italic; color:var(--muted); }
+  .plinks{ font-size:.9rem; }
+  .plinks a::before{ content:"["; color:var(--muted); }
+  .plinks a::after{ content:"]"; color:var(--muted); }
+  .note{ color:var(--muted); font-size:.9rem; margin-top:6px; }
+
+  footer{ margin-top:56px; text-align:center; color:var(--muted); font-size:.85rem; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <h1>Jiaqi Yang</h1>
+    <p class="tagline">Embodied AI · Robot Learning · 3D Vision</p>
+    <p class="links">
+      <a href="mailto:yangjq12022@shanghaitech.edu.cn">Email</a><span class="sep">/</span>
+      <a href="https://scholar.google.com/citations?user=f7ox7CIAAAAJ&hl=en">Google Scholar</a><span class="sep">/</span>
+      <a href="https://github.com/greatoyster">GitHub</a>
+    </p>
+  </header>
+
+  <section>
+    <h2>About</h2>
+    <div class="bio">
+      <p>
+        I am a Ph.D. student in Computer Science at
+        <strong>ShanghaiTech University</strong>, in the Mobile Perception Lab
+        advised by Prof. Laurent Kneip. I am currently a visiting researcher at
+        <strong>MBZUAI</strong> in the group of Prof. Xingxing Zuo.
+      </p>
+      <p>
+        My research is on <strong>embodied AI and robot learning</strong> —
+        dexterous manipulation, hand-object interaction, and object pose
+        estimation — powered by 3D vision and generative models.
+      </p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Publications</h2>
+    <ol class="pubs">
+
+      <li>
+        <div class="ptitle"><a href="https://arxiv.org/abs/2605.18553">StableHand: Quality-Aware Flow Matching for World-Space Dual-Hand Motion Estimation from Egocentric Video</a></div>
+        <div class="pauthors">Huajian Zeng, Chaohua Yao, Yuantai Zhang, <b>Jiaqi Yang</b>, Rolandos Alexandros Potamias, Xingxing Zuo</div>
+        <div class="pvenue">arXiv preprint, 2026</div>
+        <div class="plinks"><a href="https://arxiv.org/abs/2605.18553">arXiv</a> <a href="https://huajian-zeng.github.io/projects/stablehand/">project</a></div>
+      </li>
+
+      <li>
+        <div class="ptitle"><a href="https://arxiv.org/abs/2602.13444">FlowHOI: Flow-based Semantics-Grounded Generation of Hand-Object Interactions for Dexterous Robot Manipulation</a></div>
+        <div class="pauthors">Huajian Zeng, L. Chen, <b>Jiaqi Yang</b>, Yuantai Zhang, F. Shi, P. Liu, Xingxing Zuo</div>
+        <div class="pvenue">arXiv preprint, 2026</div>
+        <div class="plinks"><a href="https://arxiv.org/abs/2602.13444">arXiv</a> <a href="https://huajian-zeng.github.io/projects/flowhoi/">project</a></div>
+      </li>
+
+      <li>
+        <div class="ptitle"><a href="https://arxiv.org/abs/2605.17327">Efficient Feature-Free Initialization for Monocular Visual-Inertial Systems Using a Feed-Forward 3D Model</a></div>
+        <div class="pauthors">Yuantai Zhang, <b>Jiaqi Yang</b>, Huajian Zeng, Changhao Chen, Haoang Li, Liang Li, Dezhen Song, Xingxing Zuo</div>
+        <div class="pvenue">Robotics: Science and Systems (RSS), 2026</div>
+        <div class="plinks"><a href="https://arxiv.org/abs/2605.17327">arXiv</a> <a href="https://github.com/Yuantai-Z/FF-VIO-Init">code</a></div>
+      </li>
+
+      <li>
+        <div class="ptitle">Synthesize-to-Adapt: Test-Time Adaptation for Category-Level Object Pose Estimation with Generative Models</div>
+        <div class="pauthors"><b>Jiaqi Yang</b>, et al.</div>
+        <div class="pvenue">IEEE Robotics and Automation Letters (RA-L), under review, 2025</div>
+      </li>
+
+      <li>
+        <div class="ptitle"><a href="https://arxiv.org/abs/2503.19625">DynOPETs: A Versatile Benchmark for Dynamic Object Pose Estimation and Tracking in Moving Camera Scenarios</a></div>
+        <div class="pauthors">Xiangting Meng<sup>*</sup>, <b>Jiaqi Yang</b><sup>*</sup>, Mingshu Chen<sup>*</sup>, Chenxin Yan, Yujiao Shi, Wenchao Ding, Laurent Kneip</div>
+        <div class="pvenue">IEEE Robotics and Automation Letters (RA-L), 2025</div>
+        <div class="plinks"><a href="https://arxiv.org/abs/2503.19625">arXiv</a> <a href="https://stay332.github.io/DynOPETs/">project</a></div>
+      </li>
+
+      <li>
+        <div class="ptitle"><a href="https://arxiv.org/abs/2409.19228">GS-EVT: Cross-Modal Event Camera Tracking based on Gaussian Splatting</a></div>
+        <div class="pauthors">Tao Liu, Runze Yuan, Yi'ang Ju, Xun Xu, <b>Jiaqi Yang</b>, Xiangting Meng, Xavier Lagorce, Laurent Kneip</div>
+        <div class="pvenue">IEEE International Conference on Robotics and Automation (ICRA), 2025</div>
+        <div class="plinks"><a href="https://arxiv.org/abs/2409.19228">arXiv</a></div>
+      </li>
+
+      <li>
+        <div class="ptitle"><a href="https://arxiv.org/abs/2511.20496">Metric, Inertially Aligned Monocular State Estimation via Kinetodynamic Priors</a></div>
+        <div class="pauthors">Jiaxin Liu, Min Li, Wanting Xu, Liang Li, <b>Jiaqi Yang</b>, Laurent Kneip</div>
+        <div class="pvenue">arXiv preprint, 2025</div>
+        <div class="plinks"><a href="https://arxiv.org/abs/2511.20496">arXiv</a></div>
+      </li>
+
+      <li>
+        <div class="ptitle"><a href="https://arxiv.org/abs/2308.08856">MV-ROPE: Multi-view Constraints for Robust Category-level Object Pose and Size Estimation</a></div>
+        <div class="pauthors"><b>Jiaqi Yang</b>, Yucong Chen, Xiangting Meng, Chenxin Yan, Min Li, Ran Cheng, Lige Liu, Tao Sun, Laurent Kneip</div>
+        <div class="pvenue">IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), 2024</div>
+        <div class="plinks"><a href="https://arxiv.org/abs/2308.08856">arXiv</a></div>
+      </li>
+
+      <li>
+        <div class="ptitle"><a href="https://arxiv.org/abs/2401.09140">Relative Pose for Nonrigid Multi-Perspective Cameras: The Static Case</a></div>
+        <div class="pauthors">Min Li<sup>*</sup>, <b>Jiaqi Yang</b><sup>*</sup>, Laurent Kneip</div>
+        <div class="pvenue">International Conference on 3D Vision (3DV), 2024</div>
+        <div class="plinks"><a href="https://arxiv.org/abs/2401.09140">arXiv</a></div>
+      </li>
+
+      <li>
+        <div class="ptitle"><a href="https://arxiv.org/abs/2409.19641">fCOP: Focal Length Estimation from Category-level Object Priors</a></div>
+        <div class="pauthors">Xinyue Zhang<sup>*</sup>, <b>Jiaqi Yang</b><sup>*</sup>, Xiangting Meng, Abdelrahman Mohamed, Laurent Kneip</div>
+        <div class="pvenue">arXiv preprint, 2024</div>
+        <div class="plinks"><a href="https://arxiv.org/abs/2409.19641">arXiv</a></div>
+      </li>
+
+      <li>
+        <div class="ptitle"><a href="https://arxiv.org/abs/2307.12558">Revisiting Event-Based Video Frame Interpolation</a></div>
+        <div class="pauthors">Jiaben Chen, Yichen Zhu, Dongze Lian, <b>Jiaqi Yang</b>, Yifu Wang, Renrui Zhang, Xinhang Liu, Shenhan Qian, Laurent Kneip, Shenghua Gao</div>
+        <div class="pvenue">IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), 2023</div>
+        <div class="plinks"><a href="https://arxiv.org/abs/2307.12558">arXiv</a> <a href="https://jiabenchen.github.io/revisit_event">project</a></div>
+      </li>
+
+      <li>
+        <div class="ptitle"><a href="https://arxiv.org/abs/2212.03814">iQuery: Instruments as Queries for Audio-Visual Sound Separation</a></div>
+        <div class="pauthors">Jiaben Chen, Renrui Zhang, Dongze Lian, <b>Jiaqi Yang</b>, Ziyao Zeng, Jianbo Shi</div>
+        <div class="pvenue">IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 2023</div>
+        <div class="plinks"><a href="https://arxiv.org/abs/2212.03814">arXiv</a> <a href="https://jiabenchen.github.io/iQuery/">project</a></div>
+      </li>
+
+      <li>
+        <div class="ptitle"><a href="https://arxiv.org/abs/2207.01404">VECtor: A Versatile Event-Centric Benchmark for Multi-Sensor SLAM</a></div>
+        <div class="pauthors">Ling Gao<sup>*</sup>, Yuxuan Liang<sup>*</sup>, <b>Jiaqi Yang</b><sup>*</sup>, Shaoxun Wu, Chenyu Wang, Jiaben Chen, Laurent Kneip</div>
+        <div class="pvenue">IEEE Robotics and Automation Letters (RA-L), 2022</div>
+        <div class="plinks"><a href="https://arxiv.org/abs/2207.01404">arXiv</a> <a href="https://star-datasets.github.io/vector/">project</a></div>
+      </li>
+
+      <li>
+        <div class="ptitle"><a href="https://arxiv.org/abs/2202.02556">DEVO: Depth-Event Camera Visual Odometry in Challenging Conditions</a></div>
+        <div class="pauthors">Yi-Fan Zuo<sup>*</sup>, <b>Jiaqi Yang</b><sup>*</sup>, Jiaben Chen, Xia Wang, Yifu Wang, Laurent Kneip</div>
+        <div class="pvenue">IEEE International Conference on Robotics and Automation (ICRA), 2022</div>
+        <div class="plinks"><a href="https://arxiv.org/abs/2202.02556">arXiv</a></div>
+      </li>
+
+      <li>
+        <div class="ptitle"><a href="https://arxiv.org/abs/2107.03011">Visual Odometry with an Event Camera Using Continuous Ray Warping and Volumetric Contrast Maximization</a></div>
+        <div class="pauthors">Yifu Wang<sup>*</sup>, <b>Jiaqi Yang</b><sup>*</sup>, Xin Peng, Peng Wu, Ling Gao, Kun Huang, Jiaben Chen, Laurent Kneip</div>
+        <div class="pvenue">Sensors, 2022</div>
+        <div class="plinks"><a href="https://arxiv.org/abs/2107.03011">arXiv</a></div>
+      </li>
+
+      <li>
+        <div class="ptitle"><a href="https://arxiv.org/abs/2109.04313">Continuous Event-Line Constraint for Closed-Form Velocity Initialization</a></div>
+        <div class="pauthors">Peng Xin, Wanting Xu, <b>Jiaqi Yang</b>, Laurent Kneip</div>
+        <div class="pvenue">British Machine Vision Conference (BMVC), 2021</div>
+        <div class="plinks"><a href="https://arxiv.org/abs/2109.04313">arXiv</a></div>
+      </li>
+
+    </ol>
+    <p class="note"><sup>*</sup> Equal contribution.</p>
+  </section>
+
+  <footer>
+    Last updated 2026 · Built with plain HTML
+  </footer>
+
+</div>
+</body>
+</html>
